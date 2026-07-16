@@ -44,9 +44,16 @@
 
 ## 🌐 Connect With Me
 
-- LinkedIn: (Add your LinkedIn)
-- Email: (Add your Email)
+<p align="left">
+<a href="https://www.linkedin.com/in/vishal-mishra-2750b333a" target="blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
----
+<a href="mailto:vm0369017@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-⭐ Thanks for visiting my profile!
+<a href="https://github.com/Vishal-cybe">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
